@@ -1,0 +1,8 @@
+# Whitelist: only the report, slides and reference papers are tracked
+/*
+!/.gitignore
+!/README.md
+!/DCT123C5_ThuyetMinh_CICIDS2017.docx
+!/DCT123C5_Slide_ThuyetMinh_CICIDS2017.pptx
+!/DCT123C5_Slide_ThuyetMinh_CICIDS2017.pdf
+!/TaiLieu/
